@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.logo {
+  width: 7%;
+  height: 7%;
+}
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  
+}
+/* Add to your style section */
+.button-row button {
+  margin: 5px;
+  padding: 0; /* Remove default button padding */
+}
+.button-row a {
+  display: block;
+  padding: 8px 15px;
+}
+.button-row a:hover {
+  opacity: 0.8;
+}
+
+/*.admin_image{
+  width:100px ;
+  object-fit: contain;
+}*/
